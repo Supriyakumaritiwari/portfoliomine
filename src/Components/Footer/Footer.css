@@ -1,0 +1,140 @@
+.footer {
+  /* background-color: #4f4c4c78; */
+  color: #ccc;
+  text-align: center;
+  padding:60px 20px 40px 20px;
+  font-family: 'Courier New', Courier, monospace;
+  position: relative;
+}
+
+.footer h2 {
+  font-size: 1.8rem;
+  font-weight: normal;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.footer p {
+  color: #a879e4;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.3rem;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  cursor: pointer;
+}
+
+.socialicons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.socialicons a {
+  color: #fff;
+  border: 1px solid #999;
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.socialicons a:hover {
+    background: linear-gradient(265deg, #df8908 80%, #b415ff 90%);
+  color: #000;
+  border-color: #a879e4;
+}
+.copyright{
+    margin-top: 30px;
+}
+.copyright p {
+  font-size: 0.9rem;
+  color: #888;
+
+  font-family: 'Courier New', Courier, monospace;
+}
+.footer {   
+  /* background-color: #4f4c4c78; */   
+  color: #ccc;   
+  text-align: center;   
+  padding:60px 20px 40px 20px;   
+  font-family: 'Courier New', Courier, monospace;   
+  position: relative; 
+}  
+
+.footer h2 {   
+  font-size: 1.8rem;   
+  font-weight: normal;   
+  margin-bottom: 10px;   
+  color: #ccc; 
+}  
+
+.footer p {   
+  color: #a879e4;   
+  font-family: 'Courier New', Courier, monospace;   
+  font-size: 1.3rem;   
+  margin-top: 20px;   
+  margin-bottom: 40px;   
+  cursor: pointer; 
+}  
+
+.socialicons {   
+  display: flex;   
+  justify-content: center;   
+  gap: 25px;   
+  margin-bottom: 20px; 
+}  
+
+.socialicons a {   
+  color: #fff;   
+  border: 1px solid #999;   
+  border-radius: 50%;   
+  padding: 12px;   
+  font-size: 20px;   
+  transition: all 0.3s ease; 
+}  
+
+.socialicons a:hover {     
+  background: linear-gradient(265deg, #df8908 80%, #b415ff 90%);   
+  color: #000;   
+  border-color: #a879e4; 
+} 
+
+.copyright {     
+  margin-top: 30px; 
+} 
+
+.copyright p {   
+  font-size: 0.9rem;   
+  color: #888;    
+  font-family: 'Courier New', Courier, monospace; 
+}  
+
+
+/* ========================= */
+/* 📱 Mobile Responsive Code */
+/* ========================= */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 15px 30px 15px;
+  }
+
+  .footer h2 {
+    font-size: 1.5rem;
+  }
+
+  .footer p {
+    font-size: 1.1rem;
+    margin-top: 15px;
+    margin-bottom: 30px;
+  }
+
+  .socialicons {
+    gap: 15px;
+  }
+
+  .socialicons a {
+    padding: 10px;
+    font-size: 18px;
+  }
+}

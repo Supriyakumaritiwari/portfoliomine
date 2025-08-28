@@ -1,0 +1,147 @@
+
+.services {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 20px;
+  margin: 20px auto 0;
+  max-width: 400px; /* Matches card width */
+}
+
+.services-title h1 {
+  font-size: 64px;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+}
+
+.services-format {
+  width: 100%;
+  padding: 20px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.services-format:hover {
+  transform: translateY(-4px);
+  border-color: white;
+}
+
+.services-format h2 {
+  font-size: 12px;
+  font-weight: 500;
+  color: #bbbbbb;
+}
+
+.services-format h3 {
+  font-size: 15px;
+  font-weight: 200;
+  color: #ffffff;
+  text-transform: capitalize;
+  margin-top: 2px;
+}
+
+.services-format p {
+  font-size: 13px;
+  color: #cccccc;
+  line-height: 1.5;
+  margin: 4px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 300px;
+}
+
+.services-format a {
+  font-size: 13px;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+.arrow-icon {
+  width: 45px;   /* Ya 12px if 15 is too big */
+  height: auto;
+  margin-left: 5px;
+}
+.services-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 70px;
+  margin-bottom: 80px;
+}
+.services-format h3{
+  font-size: 18px;
+  font-weight: 800;
+}
+.services-format h2{
+  font-size:22px;
+  font-weight: 600;
+  background: linear-gradient(270deg,#df8908 50%,#b415ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    
+}
+.services-format p{
+  color: #d4d4d4;
+  font-size: 16px;
+  line-height: 24px;
+  max-width:300px;
+
+}
+.services-readmore{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 20px;
+}
+.services-format:hover{
+  border: 2px solid #ff00ff;
+  background: linear-gradient(45deg, #3f0028,#582300);
+  transform: scale(1.05);
+  transition: 0.4s;
+}
+
+@media(max-width:768px){
+  .services{
+    align-items: start;
+    gap: 60px;
+    margin: 20px 70px;
+  }
+  .services-title h1{
+    padding: 0;
+    font-size: 50px;
+  }
+  .services-format{
+    gap: 20px;
+    padding: 32px;
+    
+  }
+  .services-format h2{
+    font-size: 25px;
+
+  }
+  .services-format p{
+    font-size: 16px;
+    line-height: 28px;
+    max-width: 270px;
+  }
+  .services-readmore img{
+    width: 20px;
+
+  }
+  .services-container{
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+}
