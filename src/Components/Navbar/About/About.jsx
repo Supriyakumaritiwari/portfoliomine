@@ -1,5 +1,6 @@
 import React from 'react'
 import './About.css'
+import { FaCode, FaTools, FaLanguage, FaDatabase } from 'react-icons/fa'
 // import prof from'../../assets/prof.png'
 const About = () => {
     return (
@@ -22,12 +23,53 @@ const About = () => {
                         <p>Hello! I'm Supriya Kumari, I'm Supriya Kumari, a  B.Tech CSE student passionate about web development using HTML, CSS, JavaScript, React.js, and SQL.</p>
                         <p>I've learned Python and C/C++, and I'm currently exploring Java and backend development to become a full-stack developer. </p>
                     </div>
-                    <div className="about-skills">
-                        <div className="about-skill"><p>HTML & CSS</p><hr style={{ width: "80%" }} /></div>
-                        <div className="about-skill"><p>Javascript</p><hr style={{ width: "50%" }} /></div>
-                        <div className="about-skill"><p>ReactJS</p><hr style={{ width: "40%" }} /></div>
-                        <div className="about-skill"><p>Python</p><hr style={{ width: "60%" }} /></div>
-                        <div className="about-skill"><p>SQL</p><hr style={{ width: "70%" }} /></div>
+
+                    {/* Skills as Cards */}
+                    <div className="skills-grid">
+                        <div className="skill-card">
+                            <div className="skill-card-header">
+                                <FaCode />
+                                <h3>Frontend</h3>
+                            </div>
+                            <ul>
+                                <li>React</li>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </div>
+                        <div className="skill-card">
+                            <div className="skill-card-header">
+                                <FaTools />
+                                <h3>Tools</h3>
+                            </div>
+                            <ul>
+                                <li>GitHub</li>
+                                <li>Figma</li>
+                                <li>VS Code</li>
+                                <li>Canva</li>
+                                <li>MS Office</li>
+                            </ul>
+                        </div>
+                        <div className="skill-card">
+                            <div className="skill-card-header">
+                                <FaLanguage />
+                                <h3>Languages</h3>
+                            </div>
+                            <ul>
+                                <li>Python</li>
+                                <li>C++</li>
+                            </ul>
+                        </div>
+                        <div className="skill-card">
+                            <div className="skill-card-header">
+                                <FaDatabase />
+                                <h3>Database</h3>
+                            </div>
+                            <ul>
+                                <li>MySQL</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>

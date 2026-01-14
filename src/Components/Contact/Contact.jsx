@@ -30,19 +30,19 @@ const Contact = () => {
       event.target.reset();
     } else {
       console.log("Error", data);
-      setResult(data.message);
     }
   };
 
   return (
     <div id='contact' className='contact'>
         <div className="contact-title">
-             <h1>Let'<span className="highlight">s Connect</span></h1>  
+             <h1>Let's <span className="highlight">Connect</span></h1>  
         </div>
+        
         <div className="contact-section">
             <div className="contact-left">
                 <h1>Say Hello!</h1>
-                <p>Open for new projects and collaborations. Let’s build something amazing together</p>
+                <p>Open for new projects and collaborations. Let's build something amazing together</p>
                 <div className="contact-details">
                     <div className="contact-detail">
                         <img src={mail} alt="" /> <p>91ethics@gmail.com</p>

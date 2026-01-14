@@ -131,9 +131,9 @@
     align-items: start;
     position: fixed;
     top: 0;
-    right: -350px;
+    right: -350px; /* hidden by default */
     background-color: #1f0016;
-    width: 350px;
+    width: min(350px, 85vw); /* prevent overflow on small phones */
     height: 100%;
     padding-top: 60px;
     gap: 30px;

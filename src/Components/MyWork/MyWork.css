@@ -38,7 +38,7 @@
   grid-template-columns: 1fr 1fr;
   gap: 30px;
   width: 100%;
-  max-width: 90vx;
+  max-width: 90vw;
   margin: auto;
   padding: 20px;
   
@@ -98,7 +98,7 @@
 
 @media(max-width:768px){
   .mywork{
-    gap: 50px;
+    gap: 40px;
     margin: 50px 70px;
     align-items: start;
   }
@@ -108,12 +108,41 @@
     font-weight: 600;
   }
   .mywork-container{
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 10px;
   }
   .mywork-container img{
-    padding: 20px 40px;
-    margin: 50px auto;
+    height: 250px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
     cursor: pointer;
+  }
+  .mywork-showmore{
+    font-size: 18px;
+    padding: 12px 25px;
+    margin-bottom: 60px;
+  }
+}
+
+@media(max-width:480px){
+  .mywork{
+    gap: 30px;
+    margin: 30px 20px;
+  }
+  .mywork-title h1{
+    font-size: 36px;
+  }
+  .mywork-container{
+    gap: 20px;
+    padding: 5px;
+  }
+  .mywork-container img{
+    height: 200px;
+  }
+  .mywork-showmore{
+    font-size: 16px;
+    padding: 10px 20px;
   }
 }

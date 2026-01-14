@@ -1,4 +1,3 @@
-
 .services {
   display: flex;
   flex-direction: column;
@@ -6,7 +5,7 @@
   gap: 20px;
   padding: 30px 20px;
   margin: 20px auto 0;
-  max-width: 400px; /* Matches card width */
+  max-width: 1200px; /* increased for wider grid */
 }
 
 .services-title h1 {
@@ -14,6 +13,21 @@
   font-weight: 700;
   color: white;
   text-align: center;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 70px;
+  margin-bottom: 80px;
+}
+
+/* Tablet: 2 columns */
+@media (max-width: 1024px) {
+  .services-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
 }
 
 .services-format {
@@ -30,118 +44,113 @@
 }
 
 .services-format:hover {
-  transform: translateY(-4px);
-  border-color: white;
-}
-
-.services-format h2 {
-  font-size: 12px;
-  font-weight: 500;
-  color: #bbbbbb;
+  border: 2px solid #ff00ff;
+  background: linear-gradient(45deg, #3f0028, #582300);
+  transform: scale(1.05);
+  transition: 0.4s;
 }
 
 .services-format h3 {
-  font-size: 15px;
-  font-weight: 200;
+  font-size: 18px;
+  font-weight: 800;
   color: #ffffff;
-  text-transform: capitalize;
   margin-top: 2px;
 }
 
-.services-format p {
-  font-size: 13px;
-  color: #cccccc;
-  line-height: 1.5;
-  margin: 4px 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 300px;
-}
-
-.services-format a {
-  font-size: 13px;
-  color: white;
-  text-decoration: none;
-  display: flex;
-  align-items: center;
-  margin-top: 5px;
-}
-.arrow-icon {
-  width: 45px;   /* Ya 12px if 15 is too big */
-  height: auto;
-  margin-left: 5px;
-}
-.services-container{
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 70px;
-  margin-bottom: 80px;
-}
-.services-format h3{
-  font-size: 18px;
-  font-weight: 800;
-}
-.services-format h2{
-  font-size:22px;
+.services-format h2 {
+  font-size: 22px;
   font-weight: 600;
-  background: linear-gradient(270deg,#df8908 50%,#b415ff 100%);
+  background: linear-gradient(270deg, #df8908 50%, #b415ff 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-    
 }
-.services-format p{
-  color: #d4d4d4;
-  font-size: 16px;
-  line-height: 24px;
-  max-width:300px;
 
+.services-format p {
+  font-size: 16px;
+  color: #d4d4d4;
+  line-height: 24px;
+  max-width: 300px;
+
+  /* ✅ Show full text (no cut off) */
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
 }
-.services-readmore{
+
+.services-readmore {
   display: flex;
   gap: 20px;
   align-items: center;
   margin-top: 20px;
 }
-.services-format:hover{
-  border: 2px solid #ff00ff;
-  background: linear-gradient(45deg, #3f0028,#582300);
-  transform: scale(1.05);
-  transition: 0.4s;
+
+.arrow-icon {
+  width: 45px;
+  height: auto;
+  margin-left: 5px;
 }
 
-@media(max-width:768px){
-  .services{
+@media (max-width: 768px) {
+  .services {
     align-items: start;
-    gap: 60px;
-    margin: 20px 70px;
+    gap: 40px;
+    margin: 50px 70px;
+    padding: 20px 0;
   }
-  .services-title h1{
+
+  .services-title h1 {
     padding: 0;
     font-size: 50px;
   }
-  .services-format{
-    gap: 20px;
-    padding: 32px;
-    
-  }
-  .services-format h2{
-    font-size: 25px;
 
+  .services-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 60px;
   }
-  .services-format p{
+
+  .services-format {
+    gap: 15px;
+    padding: 25px 20px;
+    width: 100%;
+  }
+
+  .services-format h2 {
+    font-size: 22px;
+  }
+
+  .services-format p {
     font-size: 16px;
-    line-height: 28px;
-    max-width: 270px;
+    line-height: 24px;
+    max-width: 100%;
   }
-  .services-readmore img{
-    width: 20px;
 
+  .services-readmore img {
+    width: 18px;
   }
-  .services-container{
-    grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 480px) {
+  .services {
+    margin: 30px 20px;
     gap: 30px;
   }
 
+  .services-title h1 {
+    font-size: 36px;
+  }
+
+  .services-format {
+    padding: 20px 15px;
+  }
+
+  .services-format h2 {
+    font-size: 20px;
+  }
+
+  .services-format p {
+    font-size: 14px;
+    line-height: 22px;
+  }
 }

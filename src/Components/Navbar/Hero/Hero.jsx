@@ -2,7 +2,7 @@ import React from 'react';
 import './Hero.css';
 import AnchorLink from 'react-anchor-link-smooth-scroll';
 
-const RESUME_FILE = 'Supriya_Kumari_resume.pdf';
+const RESUME_FILE = 'KUMARI_SUPRIYA_CV.pdf';
 // Works for CRA, Vite, GH Pages, etc.
 const BASE =
   (import.meta && import.meta.env && import.meta.env.BASE_URL) ||

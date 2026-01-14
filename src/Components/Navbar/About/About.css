@@ -87,18 +87,29 @@
     border-radius: 10px;
 }
 .about-achivements{
-    display: flex;
+    /* Professional responsive grid */
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 24px;
     width: 100%;
-    justify-content: space-around;
-    margin-bottom: 80px;
+    align-items: stretch;
+    margin-bottom: 60px;
 }
+/* Hide separators within achievements (cleaner layout) */
+.about-achivements hr{ display: none; }
 .about-achivement{
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
     gap: 10px;
-    transform: 0.5s;
     font-size: 14px;
+    padding: 20px 16px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 } 
 .about-achivement h1{
    
@@ -113,13 +124,57 @@
     font-weight: 300;
     line-height: 1.5;
 }
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 24px;
+}
+.skill-card{
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 14px;
+    padding: 20px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+.skill-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+    border-color: rgba(0, 191, 166, 0.5);
+}
+.skill-card-header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.skill-card-header svg{
+    color: #00bfa6; /* teal */
+    font-size: 20px;
+}
+.skill-card h3{
+    font-size: 18px;
+    font-weight: 600;
+}
+.skill-card ul{
+    list-style: none;
+    margin-top: 8px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 14px;
+}
+.skill-card li{
+    color: #e5e5e5;
+    font-size: 14px;
+}
 .about-skill:hover{
     transform: scale(1.05);
     transition: 0.3s;
 }
 .about-achivement:hover{
-    transform: scale(1.12);
-    transition: 0.5s;
+    transform: translateY(-4px);
+    border-color: rgba(0, 191, 166, 0.4);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.25);
 }
 @media(max-width:768px){
     .about{
@@ -149,39 +204,78 @@
         line-height: 32px;
         
     }
-    .about-skill{
-        gap: 20px;
-        align-items: center;
-        
+    /* Hide separators between achievements on tablet too */
+    .about-achivements hr{ display: none; }
+    /* Hide whole achievements section on tablets */
+    .about-achivements{ display: none !important; }
+    .skills-grid{
+        grid-template-columns: 1fr;
+        width: 100%;
     }
-    .about-skill p{
-        font-size: 20px;
-    }
-    .about-skill hr{
-        height: 6px;
-        
-    }
-    .about-achivements{
-        justify-content: space-between;
-        display: flex;
-        flex-wrap: wrap;
-        margin-bottom: 60px;
-    }
+    /* (Removed grid override to keep section hidden on tablets) */
     .about-achivement{
-        gap: 6px;
+        gap: 12px;
         text-align: center;
-        
+        padding: 20px 15px;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
     }
     .about-achivement h1{
-        font-size: 23px;
-        font-weight: 300;
-        align-items: center;
-        flex-direction: column;
- 
+        font-size: 28px;
+        font-weight: 600;
+        margin-bottom: 5px;
     }
     .about-achivement p{
         text-align: center;
-        font-size: 10px;
+        font-size: 14px;
+        line-height: 1.4;
+        color: #e0e0e0;
+    }
+}
 
+@media(max-width:480px){
+    .about{
+        margin: 30px 20px;
+        gap: 60px;
+    }
+    .about-title h1{
+        font-size: 36px;
+    }
+    /* Hide whole achievements section on small phones */
+    .about-achivements{ display: none !important; }
+    /* Make skills horizontal and compact on small phones */
+    .skills-grid{
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 12px;
+        padding-bottom: 6px;
+        -webkit-overflow-scrolling: touch;
+    }
+    .skill-card{
+        min-width: 200px;
+        padding: 14px;
+    }
+    .skill-card h3{ font-size: 16px; }
+    .skill-card li{ font-size: 13px; }
+
+    /* Hide separators to avoid extra rectangles on mobile */
+    .about-achivements hr{ display: none; }
+    .about-achivements{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 10px;
+    }
+    .about-achivement{
+        padding: 25px 20px;
+        gap: 15px;
+    }
+    .about-achivement h1{
+        font-size: 32px;
+    }
+    .about-achivement p{
+        font-size: 16px;
     }
 }
